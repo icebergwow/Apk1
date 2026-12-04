@@ -1,0 +1,1 @@
+Откройте проект в Android Studio. IDE создаст/подберёт Gradle wrapper при импорте. Рекомендуется JDK 17 и Android SDK Platform 35.
